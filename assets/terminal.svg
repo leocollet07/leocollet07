@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="170" viewBox="0 0 600 170" role="img" aria-label="Profile terminal">
+  <rect width="600" height="170" rx="8" fill="#1e1e2e"/>
+  <path d="M0 8A8 8 0 0 1 8 0H592A8 8 0 0 1 600 8V26H0Z" fill="#313244"/>
+  <circle cx="20" cy="13" r="5" fill="#ff5f57"/>
+  <circle cx="38" cy="13" r="5" fill="#febc2e"/>
+  <circle cx="56" cy="13" r="5" fill="#28c840"/>
+  <text x="300" y="17" text-anchor="middle" font-family="'Courier New', Consolas, monospace" font-size="12" fill="#7f849c">~/profile</text>
+
+  <text x="20" y="58" font-family="'Courier New', Consolas, monospace" font-size="13" fill="#cdd6f4"><tspan fill="#a6e3a1">$</tspan> whoami</text>
+  <text x="20" y="90" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#f5e0dc">Hi, I'm Léo</text>
+  <text x="20" y="116" font-family="'Courier New', Consolas, monospace" font-size="13" fill="#cdd6f4">Second-year Computer Science student</text>
+  <text x="20" y="144" font-family="'Courier New', Consolas, monospace" font-size="13" fill="#cdd6f4"><tspan fill="#a6e3a1">$</tspan> discord --status</text>
+  <rect x="162" y="132" width="8" height="15" fill="#cdd6f4">
+    <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <rect x="360" y="50" width="220" height="96" rx="8" fill="#181825" stroke="#313244"/>
+  <path d="M360 58A8 8 0 0 1 368 50H572A8 8 0 0 1 580 58V80H360Z" fill="#5865F2"/>
+  <text x="570" y="70" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#ffffff" opacity="0.85">DISCORD</text>
+  <circle cx="390" cy="80" r="16" fill="#313244" stroke="#181825" stroke-width="4"/>
+  <text x="390" y="86" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#cdd6f4">S</text>
+  <circle cx="402" cy="92" r="5" fill="none" stroke="#23a55a">
+    <animate attributeName="r" values="5;10" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.8;0" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="402" cy="92" r="5" fill="#23a55a" stroke="#181825" stroke-width="2"/>
+  <text x="374" y="120" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#f5e0dc">shizuo</text>
+  <text x="374" y="136" font-family="'Courier New', Consolas, monospace" font-size="12" fill="#9399b2">@shizuo_07</text>
+  <text x="570" y="136" text-anchor="end" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#23a55a">online</text>
+</svg>
